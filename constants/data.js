@@ -2,10 +2,10 @@ export const profile = {
   name: 'Carlos Borba',
   role: 'Assessor Técnico • Desenvolvedor Front-End',
   bio: 'Desenvolvedor web freelancer apaixonado por criar experiências na web. Formado em Direito, atualmente graduando em Sistemas para Internet e atuando como Desenvolvedor Front-End.',
-  whatsapp: '+5581999208186', // substitua pelo seu número real
-  email: 'carlinhos.borba@hotmail.com', // substitua
-  github: 'https://github.com/carlinhosborba', // substitua
-  linkedin: 'https://www.linkedin.com/in/carlos-borba-770b71169?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app' // substitua
+  whatsapp: '+5581999208186',
+  email: 'carlinhos.borba@hotmail.com',
+  github: 'https://github.com/carlinhosborba',
+  linkedin: 'https://www.linkedin.com/in/carlos-borba-770b71169?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app'
 };
 
 export const academic = [
@@ -16,7 +16,7 @@ export const academic = [
 export const experiencia = [
   { cargo: 'Coordenador Municipal de Local do ENEM', org: 'INEP', periodo: '2013–2024' },
   { cargo: 'Chefe de Prédio no CAC', org: 'PROGEPE/COVEST-COPSET', periodo: 'Nov/2019–Dez/2019' },
-  { cargo: 'Assessor Técnico', org: 'Prefeitura Municipal da Aliança‑PE', periodo: 'Atual' }
+  { cargo: 'Assessor Técnico', org: 'Prefeitura Municipal da Aliança-PE', periodo: 'Atual' }
 ];
 
 export const tecnologias = [
@@ -62,3 +62,4 @@ export const projetos = [
     tags: ['Web', 'Contato']
   }
 ];
+export const expoLink = "https://expo.dev/accounts/carlosborbab/projects/portfolio-rn54";

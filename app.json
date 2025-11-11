@@ -29,10 +29,24 @@
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": ["expo-router"],
-    "experiments": { "typedRoutes": true },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
     "extra": {
-      "router": {}
+      "router": {},
+      "eas": {
+        "projectId": "cc20337b-f34b-46bf-a646-5feb4c0a65a9"
+      }
+    },
+    "owner": "carlosborbab",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/cc20337b-f34b-46bf-a646-5feb4c0a65a9"
     }
   }
 }
